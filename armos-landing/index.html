@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080d12" />
+  <meta name="description" content="ARMOS Creative Digital Studio. Producción audiovisual, diseño, soluciones web, tomas aéreas con drone, impresión 3D y ARMOS Podcast." />
+  <title>ARMOS | Creative Digital Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/images/armos-podcast-logo.png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="ARMOS Contenidos Digitales, ir al inicio">
+        <img class="brand-logo" src="assets/images/armos-logo.png" alt="ARMOS Contenidos Digitales" />
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a class="nav-link active" href="#inicio">INICIO</a>
+        <a class="nav-link" href="#servicios">SERVICIOS</a>
+        <a class="nav-link" href="#proyectos">PROYECTOS</a>
+        <a class="nav-link" href="#estudio">ESTUDIO</a>
+        <a class="nav-contact" href="#contacto">CONTACTO</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <!-- Para cambiar la foto principal, reemplaza la ruta dentro de --hero-image. Las imágenes están en assets/images/. -->
+      <div class="hero-photo" style="--hero-image: url('assets/images/hero-sunset.jpg')" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-kicker">ARMOS</p>
+          <h1>CREATIVE<br />DIGITAL STUDIO</h1>
+          <p class="hero-description">Producción audiovisual, diseño y soluciones digitales<br class="desktop-break" /> para marcas, instituciones y proyectos que quieren crecer.</p>
+          <a class="button button-primary hero-button" href="https://wa.me/56975917030?text=Hola%20ARMOS%2C%20quiero%20conversar%20sobre%20un%20proyecto" target="_blank" rel="noopener noreferrer">
+            <span>HABLEMOS</span>
+            <svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M20.5 11.7a8.5 8.5 0 0 1-12.55 7.48L3 20.5l1.32-4.68A8.5 8.5 0 1 1 20.5 11.7Z" />
+              <path d="M8.65 8.45c.2-.42.46-.54.74-.54h.43c.22 0 .38.1.49.37l.7 1.64c.09.22.06.4-.09.57l-.57.65c-.16.18-.18.35-.06.56.64 1.1 1.47 1.94 2.62 2.56.2.11.37.09.53-.08l.72-.82c.16-.18.35-.22.57-.11l1.68.81c.23.11.32.28.29.51-.07.56-.36 1.01-.89 1.32-.46.27-1 .29-1.52.13-1.19-.35-2.55-1.1-3.68-2.22-1.14-1.14-1.92-2.47-2.24-3.51-.21-.69-.08-1.28.22-1.84Z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#servicios" aria-label="Desplazarse a servicios"><span></span><i></i></a>
+    </section>
+
+    <section class="services section-dark" id="servicios">
+      <div class="container services-grid">
+        <div class="services-intro">
+          <div class="section-label"><span></span>SERVICIOS</div>
+          <h2>SOLUCIONES<br />CREATIVAS<br />A TU MEDIDA.</h2>
+        </div>
+        <div class="services-list">
+          <a href="#proyectos" class="service-row"><span>PRODUCCIÓN AUDIOVISUAL <small>(VIDEOS)</small></span><b>↗</b></a>
+          <a href="#contacto" class="service-row"><span>DISEÑO GRÁFICO <small>(REDES SOCIALES)</small></span><b>↗</b></a>
+          <a href="#contacto" class="service-row"><span>DISEÑO WEB <small>(LANDING PAGE)</small></span><b>↗</b></a>
+          <a href="#proyectos" class="service-row"><span>TOMAS AÉREAS CON DRONE</span><b>↗</b></a>
+          <a href="#contacto" class="service-row"><span>IMPRESIÓN 3D</span><b>↗</b></a>
+          <a href="#proyectos" class="service-row"><span>ARMOS PODCAST</span><b>↗</b></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARRUSEL DE SERVICIOS
+         Para cambiar una fotografía, modifica la ruta en --slide-image.
+         Todas las imágenes están guardadas en assets/images/. -->
+    <section class="project-carousel" id="proyectos" aria-label="Servicios ARMOS" role="region" aria-roledescription="carrusel">
+      <div class="project-slide project-slide--drone is-active" style="--slide-image: url('assets/images/drone-closeup.jpg')" aria-hidden="false" role="group" aria-roledescription="diapositiva" aria-label="Servicios de drone">
+        <div class="project-overlay"></div>
+        <div class="container project-content">
+          <div class="section-label"><span></span>SERVICIOS AUDIOVISUALES</div>
+          <h2>SERVICIOS DE<br />DRONE</h2>
+          <p>Fotografía y video aéreo para destacar propiedades, destinos y proyectos. Creamos contenido visual para inmobiliarias, turismo, empresas y emprendimientos.</p>
+        </div>
+      </div>
+
+      <div class="project-slide project-slide--3d" style="--slide-image: url('assets/images/3d-custom-parts.jpg')" aria-hidden="true" role="group" aria-roledescription="diapositiva" aria-label="Diseño 3D e impresión personalizada">
+        <div class="project-overlay"></div>
+        <div class="container project-content">
+          <div class="section-label"><span></span>DISEÑO Y FABRICACIÓN</div>
+          <h2>DISEÑO 3D DE PIEZAS<br />E IMPRESIÓN DE PROYECTOS<br />PERSONALIZADOS</h2>
+          <p>Diseñamos y fabricamos piezas a medida, prototipos y objetos personalizados para transformar ideas en soluciones reales.</p>
+        </div>
+      </div>
+
+      <div class="project-slide project-slide--video" style="--slide-image: url('assets/images/video-production.jpg')" aria-hidden="true" role="group" aria-roledescription="diapositiva" aria-label="Grabación y edición de videos para redes sociales">
+        <div class="project-overlay"></div>
+        <div class="container project-content">
+          <div class="section-label"><span></span>CONTENIDO PARA REDES</div>
+          <h2>GRABACIÓN Y EDICIÓN<br />DE VIDEOS</h2>
+          <p>¿Quieres crear reels para tu negocio y mostrar tus servicios? Producimos videos breves para presentar tus productos, contar lo que haces y conectar con tus clientes.</p>
+        </div>
+      </div>
+
+      <div class="project-slide project-slide--podcast" style="--slide-image: url('assets/images/podcast-studio.jpg')" aria-hidden="true" role="group" aria-roledescription="diapositiva" aria-label="ARMOS Podcast">
+        <div class="project-overlay"></div>
+        <div class="container project-content">
+          <div class="section-label"><span></span>CONVERSACIONES QUE INSPIRAN</div>
+          <h2>ARMOS PODCAST</h2>
+          <p>Creamos conversaciones sobre ideas, proyectos y experiencias. Escucha nuestros capítulos y participa compartiendo tu historia junto a ARMOS.</p>
+        </div>
+      </div>
+
+      <div class="carousel-indicators" role="group" aria-label="Seleccionar servicio">
+        <button class="carousel-indicator is-active" type="button" aria-label="Ver servicios de drone" aria-pressed="true" data-slide="0"></button>
+        <button class="carousel-indicator" type="button" aria-label="Ver diseño 3D e impresión personalizada" aria-pressed="false" data-slide="1"></button>
+        <button class="carousel-indicator" type="button" aria-label="Ver grabación y edición de videos" aria-pressed="false" data-slide="2"></button>
+        <button class="carousel-indicator" type="button" aria-label="Ver ARMOS Podcast" aria-pressed="false" data-slide="3"></button>
+      </div>
+    </section>
+    <section class="contact-cta" id="contacto" style="--contact-image: url('assets/images/mountain-contact.jpg')">
+      <div class="contact-shade"></div>
+      <div class="container contact-content">
+        <p class="contact-eyebrow">¿TIENES UNA IDEA EN MENTE?</p>
+        <h2>HABLEMOS DE TU PROYECTO</h2>
+        <a class="button button-outline-dark" href="https://wa.me/56975917030?text=Hola%20ARMOS%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener noreferrer">
+          CONTACTAR
+          <svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M20.5 11.7a8.5 8.5 0 0 1-12.55 7.48L3 20.5l1.32-4.68A8.5 8.5 0 1 1 20.5 11.7Z" />
+              <path d="M8.65 8.45c.2-.42.46-.54.74-.54h.43c.22 0 .38.1.49.37l.7 1.64c.09.22.06.4-.09.57l-.57.65c-.16.18-.18.35-.06.56.64 1.1 1.47 1.94 2.62 2.56.2.11.37.09.53-.08l.72-.82c.16-.18.35-.22.57-.11l1.68.81c.23.11.32.28.29.51-.07.56-.36 1.01-.89 1.32-.46.27-1 .29-1.52.13-1.19-.35-2.55-1.1-3.68-2.22-1.14-1.14-1.92-2.47-2.24-3.51-.21-.69-.08-1.28.22-1.84Z" />
+            </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="estudio">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#inicio" aria-label="ARMOS Contenidos Digitales, volver al inicio">
+        <img class="brand-logo" src="assets/images/armos-logo.png" alt="ARMOS Contenidos Digitales" />
+      </a>
+      <div class="footer-divider"></div>
+      <p class="footer-services">AUDIOVISUAL <i>/</i> DISEÑO <i>/</i> WEB <i>/</i> DRON <i>/</i> 3D</p>
+      <div class="social-links">
+        <a href="https://www.instagram.com/armos.proyectos/" target="_blank" rel="noopener noreferrer" aria-label="Instagram ARMOS">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="social-dot" cx="17.5" cy="6.8" r="1"/></svg>
+        </a>
+        <a href="https://wa.me/56975917030" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp ARMOS">
+          <svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M20.5 11.7a8.5 8.5 0 0 1-12.55 7.48L3 20.5l1.32-4.68A8.5 8.5 0 1 1 20.5 11.7Z" />
+              <path d="M8.65 8.45c.2-.42.46-.54.74-.54h.43c.22 0 .38.1.49.37l.7 1.64c.09.22.06.4-.09.57l-.57.65c-.16.18-.18.35-.06.56.64 1.1 1.47 1.94 2.62 2.56.2.11.37.09.53-.08l.72-.82c.16-.18.35-.22.57-.11l1.68.81c.23.11.32.28.29.51-.07.56-.36 1.01-.89 1.32-.46.27-1 .29-1.52.13-1.19-.35-2.55-1.1-3.68-2.22-1.14-1.14-1.92-2.47-2.24-3.51-.21-.69-.08-1.28.22-1.84Z" />
+            </svg>
+        </a>
+      </div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> ARMOS Creative Digital Studio</span><span>Diseño y soluciones digitales</span></div>
+  </footer>
+</body>
+</html>
