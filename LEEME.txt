@@ -1,0 +1,34 @@
+ARMOS — CREATIVE DIGITAL STUDIO
+Proyecto web limpio para trabajar en Visual Studio Code.
+
+ESTRUCTURA
+- index.html
+- css/style.css
+- js/main.js
+- assets/images/ (fotografías y logos)
+
+ABRIR
+1. Extrae la carpeta ARMOS_LANDING_DEFINITIVA en el Escritorio.
+2. Abre Visual Studio Code.
+3. Selecciona Archivo > Abrir carpeta.
+4. Elige ARMOS_LANDING_DEFINITIVA (no abras solo el HTML ni el ZIP).
+5. Haz clic derecho en index.html > Open with Live Server.
+
+IMÁGENES
+Todas las imágenes están incluidas localmente en assets/images.
+Las rutas del HTML son relativas a index.html: assets/images/nombre.jpg.
+Las rutas del CSS, si las agregas, deben subir un nivel: ../assets/images/nombre.jpg.
+Conserva los nombres de archivo al reemplazar fotografías.
+
+FUNCIONES
+- Carrusel automático cada 5 segundos con indicadores.
+- Menú móvil.
+- Imágenes locales incluidas.
+- Diseño adaptable a escritorio y móvil.
+- WhatsApp: +56 9 7591 7030.
+- Instagram: https://www.instagram.com/armos.proyectos/
+
+NOTA
+Esta carpeta es una copia limpia e independiente. No contiene .git ni scripts que publiquen cambios.
+Primero comprueba el sitio local con Live Server. La publicación en GitHub se hará después,
+desde esta carpeta y una vez validada la vista local.
