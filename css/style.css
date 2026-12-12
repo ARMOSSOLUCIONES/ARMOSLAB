@@ -223,10 +223,15 @@ a { color: inherit; }
   .main-nav.is-open { display: flex; }
   .nav-link { padding: 13px 4px; }
   .nav-contact { text-align: center; margin-top: 8px; }
-  .hero { min-height: 650px; height: auto; max-height: none; align-items: flex-end; padding: 145px 0 105px; }
-  .hero-photo { width: 100%; opacity: .82; }
-  .hero-photo img { object-position: 58% 56%; }
-  .hero::before { background: linear-gradient(90deg, rgba(8,13,19,.92), rgba(8,13,19,.62)), linear-gradient(0deg, #080d12 0%, transparent 72%); }
+  .hero { min-height: 610px; height: auto; max-height: none; align-items: flex-end; padding: 145px 0 105px; }
+  /* En móvil mantenemos la foto a pantalla completa, pero evitamos oscurecerla demasiado. */
+  .hero-photo { width: 100%; opacity: 1; }
+  .hero-photo img { object-fit: cover; object-position: 68% center; }
+  .hero::before {
+    background:
+      linear-gradient(90deg, rgba(8,13,19,.78), rgba(8,13,19,.38)),
+      linear-gradient(0deg, rgba(8,13,19,.82) 0%, rgba(8,13,19,.08) 78%);
+  }
   .hero-inner { padding-top: 0; }
   .hero-copy { max-width: 540px; }
   .hero-kicker { font-size: 26px; }
@@ -258,7 +263,8 @@ a { color: inherit; }
 
 @media (max-width: 430px) {
   .container { width: calc(100% - 36px); }
-  .hero { min-height: 610px; padding-bottom: 100px; }
+  .hero { min-height: 590px; padding-bottom: 100px; }
+  .hero-photo img { object-position: 70% center; }
   .hero h1 { font-size: 29px; letter-spacing: .15em; }
   .hero-kicker { font-size: 23px; letter-spacing: .28em; }
   .hero-description { font-size: 12px; }
